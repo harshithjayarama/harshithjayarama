@@ -22,8 +22,8 @@ jobs:
         with:
           github_user_name: harshithjayarama
           outputs: |
-            dist/github-snake.svg?color_snake=FCEE0A&color_dots=%23FF003C,%23FCEE0A,%2300F0FF,%238a8a8a,%231a1a1a
-            dist/github-snake-dark.svg?palette=github-dark&color_snake=FCEE0A&color_dots=%23FF003C,%23FCEE0A,%2300F0FF,%238a8a8a
+            dist/github-snake.svg?color_snake=00FF88&color_dots=%2300FF88,%2300F0FF,%234CC9F0,%239D4EDD,%2300C9A7
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=00FF88&color_dots=%2300FF88,%2300F0FF,%234CC9F0,%239D4EDD,%2300C9A7
 
       - uses: crazy-max/ghaction-github-pages@v4
         with:
