@@ -1,4 +1,4 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FCEE0A,100:FF003C&height=220&section=header&text=HARSHITH%20J&fontSize=64&fontColor=000000&animation=fadeIn&fontAlignY=38&desc=COMPUTER%20%26%20COMMUNICATION%20ENGINEERING%20%E2%80%94%20KSIT%2C%20BENGALURU&descAlignY=56&descSize=17&descColor=000000" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FCEE0A,100:FF003C&height=220&section=header&text=HARSHITH%20J&fontSize=64&fontColor=000000&animation=fadeIn&fontAlignY=38&desc=COMPUTER%20AND%20COMMUNICATION%20ENGINEERING%20%E2%80%94%20KSIT%2C%20BENGALURU&descAlignY=56&descSize=17&descColor=000000" />
 
 <div align="center">
 
