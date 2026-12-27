@@ -38,11 +38,11 @@
 ## 📊 GitHub Stats
 
 <p>
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=harshithjayarama&show_icons=true&bg_color=0d0d0d&title_color=FCEE0A&text_color=EDEDED&icon_color=FF003C&border_color=FCEE0A&count_private=true" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=harshithjayarama&theme=2077" />
   <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=harshithjayarama&background=0d0d0d&border=FCEE0A&stroke=FCEE0A&ring=FF003C&fire=FF003C&currStreakNum=FCEE0A&sideNums=FCEE0A&currStreakLabel=FCEE0A&sideLabels=EDEDED&dates=8a8a8a" />
 </p>
 <p>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=harshithjayarama&layout=compact&bg_color=0d0d0d&title_color=FCEE0A&text_color=EDEDED&border_color=FCEE0A&langs_count=6" />
+  <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=harshithjayarama&theme=2077" />
 </p>
 
 ## 🏆 HackerRank
