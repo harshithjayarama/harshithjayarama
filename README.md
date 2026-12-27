@@ -1,23 +1,14 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FCEE0A,100:FF003C&height=220&section=header&text=HARSHITH%20J&fontSize=64&fontColor=000000&animation=fadeIn&fontAlignY=38&desc=COMPUTER%20AND%20COMMUNICATION%20ENGINEERING%20%E2%80%94%20KSIT%2C%20BENGALURU&descAlignY=56&descSize=17&descColor=000000" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FCEE0A,100:FF003C&height=220&section=header&text=HARSHITH%20J&fontSize=64&fontColor=000000&animation=fadeIn&fontAlignY=50" />
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&weight=700&duration=2800&pause=800&color=FCEE0A&center=true&vCenter=true&width=650&lines=Wake+up%2C+samurai.;CCE+undergrad+%40+KSIT%2C+Bengaluru;Java+%E2%80%A2+React+%E2%80%A2+Node.js+%E2%80%A2+SQLite;Night+City+mindset.+Bengaluru+streets.)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&weight=700&duration=2800&pause=800&color=FCEE0A&center=true&vCenter=true&width=650&lines=Wake+up%2C+samurai.;Java+%E2%80%A2+React+%E2%80%A2+Node.js+%E2%80%A2+SQLite)](https://git.io/typing-svg)
 
 > *Wake up, samurai — we've got code to ship.*
 
 <img src="https://komarev.com/ghpvc/?username=harshithjayarama&style=flat-square&color=FCEE0A" />
 
 </div>
-
-## ⚡ About Me
-
-- 🎓 CCE undergrad at **Kammavari Sangha Institute of Technology, Bengaluru**
-- 💻 Into Java, JavaScript and building things with a team, not alone
-- 🏆 HackerRank certified in **Problem Solving (Basic)** — Java badge on the way up
-- 🌃 Edgerunner in training — Night City mindset, Bengaluru streets
-- ⚽ Messi > Ronaldo. RCB forever.
-- 🎌 Anime, gym, and long rides on my Classic 350
 
 ## 🛠️ Tech Stack
 
@@ -44,12 +35,6 @@
 <p>
   <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=harshithjayarama&theme=2077" />
 </p>
-
-## 🏆 HackerRank
-
-<a href="https://www.hackerrank.com/profile/jayarama_harshi1">
-  <img src="https://img.shields.io/badge/HackerRank-Problem_Solving_Basic-FCEE0A?style=for-the-badge&logo=hackerrank&logoColor=000000" />
-</a>
 
 ## 🐍 Contribution Snake
 
